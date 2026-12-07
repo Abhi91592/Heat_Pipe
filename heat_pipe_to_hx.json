@@ -1,0 +1,15 @@
+{
+  "do_m": 0.02,
+  "di_m": 0.016,
+  "t_wall_m": 0.002,
+  "Le_m": 0.05,
+  "La_m": 0.1,
+  "Lc_m": 0.05,
+  "wick_layers": 7,
+  "wick_layer_t_m": 3.81e-05,
+  "wick_t_m": 0.0002667,
+  "Q_design_W": 2000,
+  "fluid": "lithium",
+  "wall_material": "tungsten",
+  "saved": "2026-12-05T21:02:07"
+}
